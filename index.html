@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message for You 🌙</title>
+    <style>
+        body {
+            margin: 0; padding: 0;
+            background: #1a1a2e;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex; justify-content: center; align-items: center;
+            height: 100vh; overflow: hidden;
+        }
+        .heart {
+            position: absolute;
+            bottom: -50px;
+            font-size: 24px;
+            animation: floatUp 6s linear infinite;
+            opacity: 0.8;
+            z-index: 0;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 40px; border-radius: 25px;
+            text-align: center; z-index: 1;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            max-width: 350px;
+        }
+        h1 { color: #ff7675; margin-top: 0; }
+        .btn {
+            display: inline-block; background: #ff7675;
+            color: white; padding: 12px 25px;
+            border-radius: 50px; text-decoration: none;
+            font-weight: bold; margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+    <div class="heart" style="left: 25%; animation-delay: 2s;">💖</div>
+    <div class="heart" style="left: 50%; animation-delay: 4s;">💗</div>
+    <div class="heart" style="left: 75%; animation-delay: 1s;">🌹</div>
+    <div class="heart" style="left: 90%; animation-delay: 5s;">✨</div>
+
+    <div class="card">
+        <div style="font-size: 50px; margin-bottom: 10px;">😴💕</div>
+        <h1>I'm So Sorry!</h1>
+        <p>I turned into a <b>sleepyhead</b> right in the middle of our talk. 🌙</p>
+        <p>You're far too special to be left on read. ✨</p>
+        
+        <a href="https://wa.me/YOUR_PHONE_NUMBER" class="btn">Wake me up? 🥰</a>
+    </div>
+</body>
+</html>
